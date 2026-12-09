@@ -1,6 +1,6 @@
 # TCGA-p53-Capstone-Project
 ## Project question: 
-In liver hepatocellular carcinoma (LIHC), does PLK expression respond to a loss of p53 function? This project utilises data from The Cancer Genome Atlas (TCGA) to examine the correlation between PLK1 expression and TP53 status by systematically comparing tumour samples with normal tissue, as well as analysing  differences between TP53-mutant and TP53-wild-type tumours.
+In liver hepatocellular carcinoma (LIHC), does PLK1 expression respond to a loss of p53 function? This project utilises data from The Cancer Genome Atlas (TCGA) to examine the relationship between PLK1 expression and TP53 status by systematically comparing tumour samples with normal tissue, as well as analysing  differences between TP53-mutant and TP53-wild-type tumours.
 
 ## Gene and cancer type:
 - **Gene:** PLK1 (Polo-Like Kinase 1)
@@ -9,7 +9,7 @@ In liver hepatocellular carcinoma (LIHC), does PLK expression respond to a loss 
 
 ## Repository contents
 - `FINAL_01_cohort_table.ipynb` - The patient cohort is cleaned and summarised, producing statistics.
-- `FINAL_02_p53_analysis.ipynb` - PLK1 expression is examined across cancer types; LIHC normal and tumour samples are compared; an analysis of differences between TP53-mutant and wild-type tumours is carried out, with box plots present.
+- `FINAL_02_p53_analysis.ipynb` - PLK1 expression is examined across cancer types; LIHC normal and tumour samples are compared; an analysis of differences between TP53-mutant and wild-type tumours is carried out, and the expression differences are visualised using box plots.
 - `Copy_of_03_extension.ipynb` - Option A. An investigation into TP53 copy-number loss in LIHC TP53 wild-type tumours.
 
 ## How to run the project
